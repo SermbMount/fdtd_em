@@ -2,7 +2,7 @@
  计算电磁学的扩散模型 (Diffusion-Based Electromagnetic Inverse Design)
 
 
- 1. 项目简介 (Introduction) ##
+ 1. 项目简介 (Introduction) 
 本项目致力于解决计算电磁学中的“逆向设计 (Inverse Design)”问题。
 
 传统的电磁器件设计通常依赖于经验直觉或耗时的启发式优化算法，需要反复调用正向物理求解器
