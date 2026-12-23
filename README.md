@@ -11,7 +11,7 @@
 
 只需输入期望的二维电磁场分布图，模型即可在数秒钟内从纯噪声中直接生成对应的三维物理结构参数。
 
- 2. 核心算法与数据流 (Core Algorithm & Data Pipeline) ##
+ 2. 核心算法与数据流 (Core Algorithm & Data Pipeline) 
 
 正向物理引擎：基于 PyTorch 加速的 FDTD (时域有限差分) 求解器，支持 CUDA 硬件加速。
 
